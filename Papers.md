@@ -5,15 +5,12 @@
 ## Attributes
 
 *     id: The unique identifier
-*     name: Name of the company
-*     image: URL pointing to an image (such as a logo)
-*     city: City of residence
-*     country: Country of residence
-*     deck: Short description
-*     date_founded: A datetime representation of when the company was founded
+*     title: title of the paper
+*     authors = authors of the papers
+*     journal = journal that the paper is in
+*     year = the year the paper was published
+*     abstract = summary of the paper
 
 ## Relationships
-
-*     people: People that work or have worked for the company at some point
-*     developed_games: Games the company has developed
-*     published_games: Games the company has published
+r
+*     papers_journal: Journals that the paper was featured in
