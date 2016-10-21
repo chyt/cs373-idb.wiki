@@ -1,9 +1,9 @@
-# SWE Project 3 Technical Report 
+## SWE Project 3 Technical Report 
 Research Paper Website
-# Team Name: 
+## Team Name: 
 Team Research Papers
 
-# Team Members:
+## Team Members:
 - Charles Tian
 - Eric Erickson
 - Ryan Shea
