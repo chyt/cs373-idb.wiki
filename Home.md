@@ -1,5 +1,5 @@
-## SWE Project 3 Technical Report 
-GGM8 Website
+# SWE Project 3 Technical Report 
+Research Paper Website
 # Team Name: 
 Team Research Papers
 
