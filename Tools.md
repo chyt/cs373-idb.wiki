@@ -1,8 +1,19 @@
+## Tools
+
+We used the following tools to help us throughout our development process throughout the project:
+ - Slack: for messaging and communication
+ - Name Cheap: getting a free domain name
+ - Digital Ocean - hosting the server using a Droplet
+ - Flask: a python framework for deploying our web server
+ - Apiary - documenting the API that we will be implementing to fetch data from the database
+ - Bootstrap - CSS/JavaScript library to beautify and standardize the look of our website
+ - Bootstrap [Yeti Theme] (https://bootswatch.com/yeti/) - a specific Bootstrap theme that we used
+
 ## Models
 
 Our models were created using flask's version of sqlalchemy, with the diagram showing their multiplicity being created from the YUML website. These models would allow developers to get trends over the years of different journals and see data about specific papers with their data on them.
 
-### UML
+## UML
 
 Our data model's UML depiction was very simple to create using the YUML website. Once we figured out the correct multiplicity between the 3 pillars, we were able to create the diagram below. The diagram shows that between journals and papers there is a one to many relationships which makes sense because a journal can have as many papers in it as it wants to publish but a paper can only be published within a year. This relationship is basically the same as the one between years and papers because a paper can only be published within one year but as many papers as people are publishing can be published within a year. There is a one to one relationship both ways between years and journals as each of them has a top of the other.
 
