@@ -9,7 +9,8 @@ Journals contain conveniently accessed and extremely relevant information when g
 
 ## Selecting our characteristics
 When choosing what characteristics to attach to each pillar, we once again had specific criteria. First, our characteristics must be conveniently reachable from our database. This one is not as bad as it seems, as we are building the database, and can structure it according to the characteristics we choose. Second, for each pillar, for other pillar, at least one characteristic of the former must connect to each of the latter. Third, the information cannot be worthless. (irrelevant in any context).
-The characteristics had to be updated in the second portion of the project when we went to scrape the data and implement the database. Certain fields had to be removed because they were not actually in the return data from the Springer metadata API and others had to be changed to make it easier to display information accurately on certain models from the database such as adding the count for the top years and journals so that more can be displayed then just the name of the journal or the year.
+
+The characteristics had to be updated in the second portion of the project when we went to scrape the data and implement the database. Certain fields had to be removed because they were not actually in the return data from the Springer metadata API and others had to be changed to make it easier to display information accurately on certain models from the database such as adding the count for the top years and journals so that more can be displayed then just the name of the journal or the year. After that, we then scraped all of the years of data from the API and began getting individual papers from each of those years.
 
 Paper's Characteristics:
  - id > used as a unique identifier to differentiate papers
