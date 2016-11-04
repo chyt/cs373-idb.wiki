@@ -8,7 +8,7 @@ We used the following tools to help us throughout our development process throug
  - Apiary - documenting the API that we will be implementing to fetch data from the database
  - Bootstrap - CSS/JavaScript library to beautify and standardize the look of our website
  - Bootstrap [Yeti Theme] (https://bootswatch.com/yeti/) - a specific Bootstrap theme that we used
-
+ - Font Awesome - a font and css toolkit for our icons to improve the design
 ## Models
 
 Our models were created using flask's version of sqlalchemy, with the diagram showing their multiplicity being created from the YUML website. These models would allow developers to get trends over the years of different journals and see data about specific papers with their data on them.
