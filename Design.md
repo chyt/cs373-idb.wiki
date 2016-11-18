@@ -67,3 +67,20 @@ Now, this wasn't so simple for tables, as we needed to get more than a dictionar
 {"tablename":[{<element one fields},{<element two fields>}]}
 It doesn't look all THAT bad all written out, but reaching that point was non-trivial.
 
+##Search API
+
+###Introduction
+
+We needed to implement the search API using SQLAlchemy, and have it be able to search our pillars and return relevant results. Furthermore, the requirements stated that if multiple search parameters were given, then we had to return the AND of those results first, followed by the OR. Doing this was a significant challenge for the third part of the project.
+
+First of all, we decided to only search 2 out of our 3 pillars: Journals and Papers. We excluded years because it doesn't make sense to search for a year (you can just navigate to it directly). 
+
+###Backend
+
+The implementation was done in the backend using SQLAlchemy, where we used the `ilike` method in order to filter results and find partial matches for each of the search queries. Note that there is another method, `like`, which we could have used, but we decided to use `ilike` instead because it is case insensitive (we don't think it's good design to require that the users match case for the search). We first ran AND queries on our postgreSQL database, then OR queries. Additionally, it is important to note that when running OR queries, we explicitly exclude results that we already found using our AND queries, so that we can ensure that we are delivering unique search results.
+
+Furthermore, we decided to restrict the number of results for each query to 15, to prevent potentially outputting our entire database on specific search queries.
+
+###Frontend
+
+On the frontend, we added a search box on the home page in order to connect to the search route in Flask. We used a similar design as the pillar table pages, except that we specified whether each result was a AND or OR result for papers and journals. As specified in the requirements, we also properly ordered the search results so that AND preceded OR.
